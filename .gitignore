@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target/
+
+# Local environment and generated files
+.env
+.env.*
+!.env.example
+*.log
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+product_requirements_document_aegismetrics.md

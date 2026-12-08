@@ -1,0 +1,16 @@
+[package]
+name = "aegis-query"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aegis-core = { path = "../aegis-core" }
+aegis-storage = { path = "../aegis-storage" }
+axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+
+[lib]
+path = "src/lib.rs"

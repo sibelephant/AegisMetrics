@@ -1,0 +1,25 @@
+[package]
+name = "aegis-server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "aegis"
+path = "src/main.rs"
+
+[dependencies]
+aegis-core = { path = "../aegis-core" }
+aegis-wal = { path = "../aegis-wal" }
+aegis-storage = { path = "../aegis-storage" }
+aegis-ingest = { path = "../aegis-ingest" }
+aegis-query = { path = "../aegis-query" }
+axum = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+
+[lib]
+path = "src/lib.rs"
